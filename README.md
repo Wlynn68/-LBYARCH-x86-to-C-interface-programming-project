@@ -1,4 +1,10 @@
 # LBYARCH x86-to-C-interface-programming-project: Grayscale Image Conversion: uint8 to Float (C + x86-64 Assembly)
+
+## Name and Section
+Member: Weng, Lyrshe C.
+Section: S30D
+
+
 ## Overview
 
 This program converts a grayscale image from 8-bit unsigned integer pixels (0 to 255) to single-precision float pixels (0.0 to 1.0) using
