@@ -42,6 +42,6 @@ The time per pixel does not increase at 1000x1000, even though that size reads 1
 
 ## Files
 
-- `main.c`: C file
-- `convert.asm`: x86-64 NASM function
+- `source\main.c`: C program file
+- `source\convert.asm`: x86-64 NASM function
 
