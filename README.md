@@ -38,7 +38,7 @@ The time per pixel does not increase at 1000x1000, even though that size reads 1
 
 ## Video
 
-- Source code walkthrough, compilation, and execution (C and x86-64): TODO
+- Source code walkthrough, compilation, and execution (C and x86-64): https://youtu.be/JrbqMARxYw0
 
 ## Files
 
